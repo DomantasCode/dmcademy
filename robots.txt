@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /.idea/
+Disallow: /.claude/
+
+Sitemap: https://www.dmcademy.com/sitemap.xml
